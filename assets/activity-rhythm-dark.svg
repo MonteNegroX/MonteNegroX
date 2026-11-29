@@ -37,6 +37,7 @@
 <circle class="p" style="animation-delay:0.56s" cx="324.6" cy="256" r="8.4" fill="#3987e5" fill-opacity="0.57"/>
 <circle class="p" style="animation-delay:0.77s" cx="558.5" cy="256" r="4.8" fill="#3987e5" fill-opacity="0.42"/>
 <circle class="p" style="animation-delay:0.8s" cx="592" cy="256" r="6.8" fill="#3987e5" fill-opacity="0.49"/>
+<circle class="p" style="animation-delay:0.98s" cx="792.5" cy="256" r="4.8" fill="#3987e5" fill-opacity="0.42"/>
 <text x="60" y="292" fill="#9198a1" font-size="12" text-anchor="end">Sun</text><line x1="74" y1="288" x2="876" y2="288" stroke="#30363d" stroke-opacity="0.5"/>
 <circle class="p" style="animation-delay:0.7s" cx="424.9" cy="288" r="6.8" fill="#3987e5" fill-opacity="0.49"/>
 <circle class="p" style="animation-delay:0.73s" cx="458.3" cy="288" r="4.8" fill="#3987e5" fill-opacity="0.42"/>
