@@ -25,8 +25,8 @@
 
 Repositories owned by others where MonteNegroX has merged pull requests:
 
-- [koala73/worldmonitor](https://github.com/koala73/worldmonitor): 1 merged
 - [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute): 1 merged
+- [koala73/worldmonitor](https://github.com/koala73/worldmonitor): 1 merged
 - [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill): 1 merged
 - [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher): 1 merged
 - [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi): 1 merged
