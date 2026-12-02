@@ -28,10 +28,10 @@ Core stack: **TypeScript**, **Python**, **React / Next.js**, **Node.js**, **Sola
 
 - [frame-ambassadors](https://github.com/MonteNegroX/frame-ambassadors) ★1: Agentic KOL campaign platform with Solana escrow
 - [gacha-capsule](https://github.com/MonteNegroX/gacha-capsule): Next.js site and pack worker for Capsule: $25 graded packs & Garage Packs with USDG on Robinhood Chain and USDC on Hyperliquid.
-- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) ★91472: merged [#8217](https://github.com/cheaper-inference/OmniRoute/pull/8217): Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude...
-- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) ★91360: merged [#5865](https://github.com/koala73/worldmonitor/pull/5865): Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and...
-- [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) ★39365: merged [#147](https://github.com/virgiliojr94/book-to-skill/pull/147): Turn any technical book PDF into a Claude Code skill: ready to study, reference, and use while you work.
-- [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) ★31005: merged [#2083](https://github.com/assafelovic/gpt-researcher/pull/2083): An autonomous agent that conducts deep research on any data using any LLM providers
+- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) ★91712: merged [#8217](https://github.com/cheaper-inference/OmniRoute/pull/8217): Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude...
+- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) ★91403: merged [#5865](https://github.com/koala73/worldmonitor/pull/5865): Open-source real-time global intelligence dashboard, REST API, and MCP server: live geopolitics, conflicts...
+- [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) ★39491: merged [#147](https://github.com/virgiliojr94/book-to-skill/pull/147): Turn any technical book PDF into a Claude Code skill: ready to study, reference, and use while you work.
+- [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) ★31027: merged [#2083](https://github.com/assafelovic/gpt-researcher/pull/2083): An autonomous agent that conducts deep research on any data using any LLM providers
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/top-stars-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/top-stars-light.svg"/><img alt="Open-source reach across external repositories with merged pull requests" src="./assets/top-stars-light.svg" width="100%"/></picture>
 
@@ -48,7 +48,7 @@ Every chart below is rendered from the live GitHub listing each time the catalog
 
 ## How I build
 
-Pulled from the GitHub API on November 30, 2026. Contribution counts and streaks include private repositories as counts only. Lines and hours come from public non-fork repositories, with any commit over 20,000 changed lines left out as a bulk import. Hours are not a stopwatch: a day counts each clock hour (UTC) in which at least one commit landed, so it cannot pass 24.
+Pulled from the GitHub API on December 2, 2026. Contribution counts and streaks include private repositories as counts only. Lines and hours come from public non-fork repositories, with any commit over 20,000 changed lines left out as a bulk import. Hours are not a stopwatch: a day counts each clock hour (UTC) in which at least one commit landed, so it cannot pass 24.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-volume-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/activity-volume-light.svg"/><img alt="Contributions, lines added and lines removed over the last 12 months" src="./assets/activity-volume-light.svg" width="100%"/></picture>
 
@@ -80,12 +80,12 @@ Pulled from the GitHub API on November 30, 2026. Contribution counts and streaks
 <details open>
 <summary>8 repositories</summary>
 
-- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) ★91472, merged [#8217](https://github.com/cheaper-inference/OmniRoute/pull/8217): Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek...
-- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) ★91360, merged [#5865](https://github.com/koala73/worldmonitor/pull/5865): Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified...
-- [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) ★39365, merged [#147](https://github.com/virgiliojr94/book-to-skill/pull/147): Turn any technical book PDF into a Claude Code skill: ready to study, reference, and use while you work.
-- [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) ★31005, merged [#2083](https://github.com/assafelovic/gpt-researcher/pull/2083): An autonomous agent that conducts deep research on any data using any LLM providers
-- [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) ★26380, merged [#1039](https://github.com/AprilNEA/OpenLogi/pull/1039): ⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀: remap buttons, DPI, and SmartShift over HID++. No account, no...
-- [agegr/pi-web](https://github.com/agegr/pi-web) ★8488, merged [#313](https://github.com/agegr/pi-web/pull/313): Web UI for the pi coding agent
+- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) ★91712, merged [#8217](https://github.com/cheaper-inference/OmniRoute/pull/8217): Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek...
+- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) ★91403, merged [#5865](https://github.com/koala73/worldmonitor/pull/5865): Open-source real-time global intelligence dashboard, REST API, and MCP server: live geopolitics, conflicts, shipping chokepoints, markets...
+- [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) ★39491, merged [#147](https://github.com/virgiliojr94/book-to-skill/pull/147): Turn any technical book PDF into a Claude Code skill: ready to study, reference, and use while you work.
+- [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) ★31027, merged [#2083](https://github.com/assafelovic/gpt-researcher/pull/2083): An autonomous agent that conducts deep research on any data using any LLM providers
+- [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) ★26440, merged [#1039](https://github.com/AprilNEA/OpenLogi/pull/1039): ⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀: remap buttons, DPI, and SmartShift over HID++. No account, no...
+- [agegr/pi-web](https://github.com/agegr/pi-web) ★8515, merged [#313](https://github.com/agegr/pi-web/pull/313): Web UI for the pi coding agent
 - [DefiLlama/DefiLlama-Adapters](https://github.com/DefiLlama/DefiLlama-Adapters) ★1280, merged [#21565](https://github.com/DefiLlama/DefiLlama-Adapters/pull/21565)
 - [DefiLlama/dimension-adapters](https://github.com/DefiLlama/dimension-adapters) ★221, merged [#10089](https://github.com/DefiLlama/dimension-adapters/pull/10089)
 
