@@ -13,13 +13,26 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.PROFILE_TOKEN || github.token }}
+
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+
+      - name: Restore activity cache
+        uses: actions/cache@v4
+        with:
+          path: /tmp/profile-activity-cache.json
+          key: profile-activity-${{ github.run_id }}
+          restore-keys: |
+            profile-activity-
+
       - name: Build profile catalog and charts
         env:
           GH_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
-        run: npm run build
+        run: node scripts/build-profile.mjs --skip-stamp-only --activity-cache /tmp/profile-activity-cache.json
+
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
