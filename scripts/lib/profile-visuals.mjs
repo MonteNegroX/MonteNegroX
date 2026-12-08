@@ -165,7 +165,7 @@ function planet(repos, groups, t) {
 		const y = 116 + i * 44;
 		const stars = g.items.reduce((n, r) => n + r.stargazerCount, 0);
 		const langs = new Set(g.items.map((r) => r.language).filter(Boolean)).size;
-		const meta = stars > 0 ? `★${fmt(stars)}` : `${langs} langs`;
+		const meta = stars > 0 ? `★${fmt(stars)}` : `${langs} ${langs === 1 ? 'lang' : 'langs'}`;
 		legend.push(`<circle cx="${lx + 5}" cy="${y - 4}" r="5" fill="${t.series[g.slot]}"/>
 <text x="${lx + 18}" y="${y}" fill="${t.text}" font-size="13.5">${esc(g.title)}</text>
 <text x="${lx + lw}" y="${y}" fill="${t.sub}" font-size="12.5" text-anchor="end"><tspan fill="${t.text}" font-weight="700">${g.items.length}</tspan> · ${meta}</text>

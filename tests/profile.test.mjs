@@ -54,8 +54,26 @@ test('buildProfile generates README, metadata, and dual-theme SVGs', () => {
 	assert.match(out.readme, /<h1 align="center">pazhik<\/h1>/);
 	assert.match(out.readme, /Open-source contributions/);
 	assert.match(out.readme, /How I build/);
+	assert.match(out.readme, /Current streak: 2 days/);
 	assert.ok(out.assets['stats-dark.svg'].includes('<svg'));
 	assert.ok(out.assets['planet-light.svg'].includes('<svg'));
 	assert.ok(out.assets['activity-calendar-dark.svg'].includes('<svg'));
 	assert.equal(summarizeActivity(activityData, { now: new Date('2026-11-25T21:00:00Z') }).totals.currentStreak, 2);
+});
+
+test('buildProfile formats singular counts cleanly', () => {
+	const repos = [
+		{ name: 'frame-ambassadors', description: 'Agentic KOL platform', stargazerCount: 1, isFork: false, topics: [], language: 'TypeScript', createdAt: '2026-05-03T10:50:42Z', diskUsage: 500 },
+	];
+	const activityData = {
+		owner: 'MonteNegroX',
+		fetchedAt: '2026-11-27T18:00:00Z',
+		calendar: [['2026-11-27', 1]],
+		commits: { 'frame-ambassadors': [[Date.parse('2026-11-27T12:00:00Z'), 1, 0, 'abc123']] },
+	};
+	const out = buildProfile(repos, { activityData, contributions: [], now: new Date('2026-11-27T18:00:00Z') });
+	assert.match(out.readme, /with 1 contribution\./);
+	assert.match(out.readme, /with 1 line changed\./);
+	assert.match(out.readme, /Last 30 days: 1 contribution, 1 line added and 0 removed across 1 active day\./);
+	assert.match(out.readme, /Current streak: 1 day\. Longest: 1 day/);
 });

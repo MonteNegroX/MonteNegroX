@@ -119,6 +119,7 @@ export function groupContributions(prs) {
 }
 
 const lines = (n) => n.toLocaleString('en-US');
+const plural = (n, one, many = `${one}s`) => `${lines(n)} ${n === 1 ? one : many}`;
 const longDate = (d) => (d ? new Date(`${d}T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' }) : 'N/A');
 
 function contributionsSection(list) {
@@ -142,11 +143,11 @@ ${list.map(row).join('\n')}
 function activitySection(a, pic) {
 	const rows = a.topRepos.map((r) => `| [${r.name}](https://github.com/${OWNER}/${r.name}) | ${lines(r.commits)} | ${lines(r.added)} | ${lines(r.removed)} |`);
 	const records = [
-		a.totals.busiest.date ? `- Busiest day: ${longDate(a.totals.busiest.date)} with ${lines(a.totals.busiest.count)} contributions.` : null,
-		a.records.biggestDay.date ? `- Biggest day for lines: ${longDate(a.records.biggestDay.date)} with ${lines(a.records.biggestDay.lines)} lines changed.` : null,
+		a.totals.busiest.date ? `- Busiest day: ${longDate(a.totals.busiest.date)} with ${plural(a.totals.busiest.count, 'contribution')}.` : null,
+		a.records.biggestDay.date ? `- Biggest day for lines: ${longDate(a.records.biggestDay.date)} with ${plural(a.records.biggestDay.lines, 'line')} changed.` : null,
 		a.records.longestDay.date ? `- Most hours with a push in one day: ${a.records.longestDay.hours} on ${longDate(a.records.longestDay.date)}.` : null,
-		`- Last 30 days: ${lines(a.last30.commits)} contributions, ${lines(a.last30.added)} lines added and ${lines(a.last30.removed)} removed across ${a.last30.activeDays} active days.`,
-		`- Current streak: ${a.totals.currentStreak} days. Longest: ${a.totals.longestStreak} days${a.totals.longestStreakEnd ? `, ending ${longDate(a.totals.longestStreakEnd)}` : ''}.`,
+		`- Last 30 days: ${plural(a.last30.commits, 'contribution')}, ${plural(a.last30.added, 'line')} added and ${lines(a.last30.removed)} removed across ${plural(a.last30.activeDays, 'active day')}.`,
+		`- Current streak: ${plural(a.totals.currentStreak, 'day')}. Longest: ${plural(a.totals.longestStreak, 'day')}${a.totals.longestStreakEnd ? `, ending ${longDate(a.totals.longestStreakEnd)}` : ''}.`,
 	].filter(Boolean);
 
 	return `
@@ -374,8 +375,8 @@ if (import.meta.url === `file://${process.argv[1]}`) {
 	console.log(`wrote ${out.count} repos in ${out.groups.length} sections to ${OUT}`);
 	for (const g of out.groups) console.log(`  ${String(g.items.length).padStart(3)}  ${g.title}`);
 
-	if (flag('publish')) {
-		if (OUT !== ROOT) throw new Error('--publish commits the checkout the script lives in; drop --out');
+	if (flag('skip-stamp-only') || flag('publish')) {
+		if (OUT !== ROOT) throw new Error('--publish/--skip-stamp-only works on the checkout the script lives in; drop --out');
 		const run = (...a) => {
 			const r = spawnSync('git', ['-c', 'credential.helper=', '-c', 'credential.helper=!gh auth git-credential', ...a], { cwd: ROOT, encoding: 'utf8' });
 			if (r.status !== 0) throw new Error(`git ${a.join(' ')}: ${r.stderr}`);
@@ -390,8 +391,10 @@ if (import.meta.url === `file://${process.argv[1]}`) {
 			console.log('profile repo already up to date');
 			process.exit(0);
 		}
-		run('commit', '--quiet', '-m', `docs: refresh profile catalog and charts (${out.count} public repositories)`);
-		run('push', '--quiet', 'origin', 'HEAD:main');
-		console.log(`published https://github.com/${OWNER}/${OWNER}`);
+		if (flag('publish')) {
+			run('commit', '--quiet', '-m', `docs: refresh profile catalog and charts (${out.count} public repositories)`);
+			run('push', '--quiet', 'origin', 'HEAD:main');
+			console.log(`published https://github.com/${OWNER}/${OWNER}`);
+		}
 	}
 }
