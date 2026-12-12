@@ -9,12 +9,12 @@
 <line x1="54" y1="161" x2="876" y2="161" stroke="#d1d9e0" stroke-opacity="0.55"/><text x="46" y="165" fill="#818b98" font-size="11" text-anchor="end">12h</text>
 <line x1="54" y1="122.5" x2="876" y2="122.5" stroke="#d1d9e0" stroke-opacity="0.55"/><text x="46" y="126.5" fill="#818b98" font-size="11" text-anchor="end">18h</text>
 <line x1="54" y1="84" x2="876" y2="84" stroke="#d1d9e0" stroke-opacity="0.55"/><text x="46" y="88" fill="#818b98" font-size="11" text-anchor="end">24h</text>
-<text x="58.6" y="256" fill="#818b98" font-size="11" text-anchor="middle">Sep 13</text>
-<text x="195.5" y="256" fill="#818b98" font-size="11" text-anchor="middle">Sep 28</text>
-<text x="332.6" y="256" fill="#818b98" font-size="11" text-anchor="middle">Oct 13</text>
-<text x="469.6" y="256" fill="#818b98" font-size="11" text-anchor="middle">Oct 28</text>
-<text x="606.6" y="256" fill="#818b98" font-size="11" text-anchor="middle">Nov 12</text>
-<text x="743.6" y="256" fill="#818b98" font-size="11" text-anchor="middle">Nov 27</text>
+<text x="58.6" y="256" fill="#818b98" font-size="11" text-anchor="middle">Sep 14</text>
+<text x="195.5" y="256" fill="#818b98" font-size="11" text-anchor="middle">Sep 29</text>
+<text x="332.6" y="256" fill="#818b98" font-size="11" text-anchor="middle">Oct 14</text>
+<text x="469.6" y="256" fill="#818b98" font-size="11" text-anchor="middle">Oct 29</text>
+<text x="606.6" y="256" fill="#818b98" font-size="11" text-anchor="middle">Nov 13</text>
+<text x="743.6" y="256" fill="#818b98" font-size="11" text-anchor="middle">Nov 28</text>
 <rect x="55.1" y="236" width="6.9" height="2" rx="1" fill="#d1d9e0"/>
 <rect x="64.2" y="236" width="6.9" height="2" rx="1" fill="#d1d9e0"/>
 <rect x="73.4" y="236" width="6.9" height="2" rx="1" fill="#d1d9e0"/>
@@ -37,15 +37,15 @@
 <rect x="228.6" y="236" width="6.9" height="2" rx="1" fill="#d1d9e0"/>
 <rect x="237.8" y="236" width="6.9" height="2" rx="1" fill="#d1d9e0"/>
 <rect x="246.9" y="236" width="6.9" height="2" rx="1" fill="#d1d9e0"/>
-<rect x="256" y="236" width="6.9" height="2" rx="1" fill="#d1d9e0"/>
-<rect class="b" style="animation-delay:0.28s;transform-origin:268.7px 238px" x="265.2" y="231.6" width="6.9" height="6.4" rx="1.5" fill="#2a78d6"><title>2026-10-06: pushes in 1 different hours, 1 contributions</title></rect>
+<rect class="b" style="animation-delay:0.26s;transform-origin:259.5px 238px" x="256" y="231.6" width="6.9" height="6.4" rx="1.5" fill="#2a78d6"><title>2026-10-06: pushes in 1 different hours, 1 contributions</title></rect>
+<rect x="265.2" y="236" width="6.9" height="2" rx="1" fill="#d1d9e0"/>
 <rect x="274.3" y="236" width="6.9" height="2" rx="1" fill="#d1d9e0"/>
-<rect x="283.4" y="236" width="6.9" height="2" rx="1" fill="#d1d9e0"/>
-<rect class="b" style="animation-delay:0.31s;transform-origin:296.1px 238px" x="292.6" y="231.6" width="6.9" height="6.4" rx="1.5" fill="#2a78d6"><title>2026-10-09: pushes in 1 different hours, 2 contributions</title></rect>
-<rect class="b" style="animation-delay:0.32s;transform-origin:305.2px 238px" x="301.7" y="225.2" width="6.9" height="12.8" rx="1.5" fill="#2a78d6"><title>2026-10-10: pushes in 2 different hours, 4 contributions</title></rect>
-<rect class="b" style="animation-delay:0.34s;transform-origin:314.3px 238px" x="310.8" y="186.7" width="6.9" height="51.3" rx="1.5" fill="#2a78d6"><title>2026-10-11: pushes in 8 different hours, 16 contributions</title></rect>
-<rect class="b" style="animation-delay:0.35s;transform-origin:323.5px 238px" x="320" y="212.3" width="6.9" height="25.7" rx="1.5" fill="#2a78d6"><title>2026-10-12: pushes in 4 different hours, 11 contributions</title></rect>
-<rect class="b" style="animation-delay:0.36s;transform-origin:332.6px 238px" x="329.1" y="225.2" width="6.9" height="12.8" rx="1.5" fill="#2a78d6"><title>2026-10-13: pushes in 2 different hours, 2 contributions</title></rect>
+<rect class="b" style="animation-delay:0.3s;transform-origin:286.8px 238px" x="283.4" y="231.6" width="6.9" height="6.4" rx="1.5" fill="#2a78d6"><title>2026-10-09: pushes in 1 different hours, 2 contributions</title></rect>
+<rect class="b" style="animation-delay:0.31s;transform-origin:296.1px 238px" x="292.6" y="225.2" width="6.9" height="12.8" rx="1.5" fill="#2a78d6"><title>2026-10-10: pushes in 2 different hours, 4 contributions</title></rect>
+<rect class="b" style="animation-delay:0.32s;transform-origin:305.2px 238px" x="301.7" y="186.7" width="6.9" height="51.3" rx="1.5" fill="#2a78d6"><title>2026-10-11: pushes in 8 different hours, 16 contributions</title></rect>
+<rect class="b" style="animation-delay:0.34s;transform-origin:314.3px 238px" x="310.8" y="212.3" width="6.9" height="25.7" rx="1.5" fill="#2a78d6"><title>2026-10-12: pushes in 4 different hours, 11 contributions</title></rect>
+<rect class="b" style="animation-delay:0.35s;transform-origin:323.5px 238px" x="320" y="225.2" width="6.9" height="12.8" rx="1.5" fill="#2a78d6"><title>2026-10-13: pushes in 2 different hours, 2 contributions</title></rect>
+<rect x="329.1" y="236" width="6.9" height="2" rx="1" fill="#d1d9e0"/>
 <rect x="338.2" y="236" width="6.9" height="2" rx="1" fill="#d1d9e0"/>
 <rect x="347.4" y="236" width="6.9" height="2" rx="1" fill="#d1d9e0"/>
 <rect x="356.5" y="236" width="6.9" height="2" rx="1" fill="#d1d9e0"/>
@@ -90,8 +90,8 @@
 <rect x="712.7" y="236" width="6.9" height="2" rx="1" fill="#d1d9e0"/>
 <rect x="721.8" y="236" width="6.9" height="2" rx="1" fill="#d1d9e0"/>
 <rect x="731" y="236" width="6.9" height="2" rx="1" fill="#d1d9e0"/>
-<rect x="740.1" y="236" width="6.9" height="2" rx="1" fill="#d1d9e0"/>
-<rect class="b" style="animation-delay:0.91s;transform-origin:752.7px 238px" x="749.2" y="231.6" width="6.9" height="6.4" rx="1.5" fill="#2a78d6"><title>2026-11-28: pushes in 1 different hours, 1 contributions</title></rect>
+<rect class="b" style="animation-delay:0.9s;transform-origin:743.6px 238px" x="740.1" y="231.6" width="6.9" height="6.4" rx="1.5" fill="#2a78d6"><title>2026-11-28: pushes in 1 different hours, 1 contributions</title></rect>
+<rect x="749.2" y="236" width="6.9" height="2" rx="1" fill="#d1d9e0"/>
 <rect x="758.4" y="236" width="6.9" height="2" rx="1" fill="#d1d9e0"/>
 <rect x="767.5" y="236" width="6.9" height="2" rx="1" fill="#d1d9e0"/>
 <rect x="776.6" y="236" width="6.9" height="2" rx="1" fill="#d1d9e0"/>
