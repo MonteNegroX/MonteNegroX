@@ -50,6 +50,16 @@
 		"homepage": "https://llama.app"
 	},
 	{
+		"name": "Game-Anything",
+		"url": "https://github.com/MonteNegroX/Game-Anything",
+		"description": "Game-Anything: Play Games. Learn Anything",
+		"topics": [],
+		"language": "JavaScript",
+		"stars": 0,
+		"fork": true,
+		"homepage": "https://agx.cool"
+	},
+	{
 		"name": "OmniRoute",
 		"url": "https://github.com/MonteNegroX/OmniRoute",
 		"description": "Never stop coding. Free MIT AI gateway: one endpoint, 268+ providers (50+ free), 500+ models: Kimi, Claude, GPT, OpenAI, Gemini, GLM...",
@@ -230,6 +240,26 @@
 		"homepage": "https://octop.cloud"
 	},
 	{
+		"name": "ACE-Music-V1-Flash",
+		"url": "https://github.com/MonteNegroX/ACE-Music-V1-Flash",
+		"description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an...",
+		"topics": [],
+		"language": "Python",
+		"stars": 0,
+		"fork": true,
+		"homepage": "https://acemusic.ai"
+	},
+	{
+		"name": "light-c",
+		"url": "https://github.com/MonteNegroX/light-c",
+		"description": "A free, minimalist, lightweight, and high-performance C-drive cleanup tool.",
+		"topics": [],
+		"language": "Rust",
+		"stars": 0,
+		"fork": true,
+		"homepage": "https://www.lightc.app/"
+	},
+	{
 		"name": "VGO",
 		"url": "https://github.com/MonteNegroX/VGO",
 		"description": "case opening site",
@@ -258,6 +288,16 @@
 		"stars": 0,
 		"fork": true,
 		"homepage": "https://code-review-graph.com"
+	},
+	{
+		"name": "ui-ux-pro-max-skill",
+		"url": "https://github.com/MonteNegroX/ui-ux-pro-max-skill",
+		"description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+		"topics": [],
+		"language": "Python",
+		"stars": 0,
+		"fork": true,
+		"homepage": "https://www.uupm.cc/"
 	},
 	{
 		"name": "ego-lite",
