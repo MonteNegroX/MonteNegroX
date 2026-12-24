@@ -1,6 +1,6 @@
 # MonteNegroX (pazhik)
 
-> Software by pazhik (@MonteNegroX): AI agents, DeFi tooling, and on-chain applications. 38 public repositories (2 original, 36 forks).
+> Software by pazhik (@MonteNegroX): AI agents, DeFi tooling, and on-chain applications. 40 public repositories (2 original, 38 forks).
 
 ## Catalog
 
@@ -14,7 +14,7 @@
 - AI agents & memory: 14 repositories
 - Browser automation & scraping: 6 repositories
 - Local inference & self-hosted: 7 repositories
-- Gaming & experiments: 6 repositories
+- Gaming & experiments: 8 repositories
 
 ## Original projects
 
@@ -31,5 +31,6 @@ Repositories owned by others where MonteNegroX has merged pull requests:
 - [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher): 1 merged
 - [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi): 1 merged
 - [agegr/pi-web](https://github.com/agegr/pi-web): 1 merged
+- [kukuvm/kuku-remote](https://github.com/kukuvm/kuku-remote): 1 merged
 - [DefiLlama/DefiLlama-Adapters](https://github.com/DefiLlama/DefiLlama-Adapters): 1 merged
 - [DefiLlama/dimension-adapters](https://github.com/DefiLlama/dimension-adapters): 1 merged
