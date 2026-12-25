@@ -100,21 +100,53 @@ const CONTRIBUTIONS_QUERY = `query($q: String!, $endCursor: String) {
 	}
 }`;
 
-function loadContributions() {
-	const out = gh(['api', 'graphql', '--paginate', '-f', `query=${CONTRIBUTIONS_QUERY}`, '-f', `q=is:pr is:merged author:${OWNER} -user:${OWNER}`, '--jq', '.data.search.nodes[]']);
-	return groupContributions(out.split('\n').filter(Boolean).map((l) => JSON.parse(l)));
+export const CREDITED_COMMITS = [
+	{ repo: 'ANDRETRIPOL/OpenGhost', sha: '4969f19508a4c0aa85113d3b96ca7024ce165b04' },
+];
+
+const CREDITED_COMMIT_QUERY = `query($owner: String!, $name: String!, $oid: GitObjectID!) {
+	repository(owner: $owner, name: $name) {
+		nameWithOwner url description stargazerCount isPrivate
+		object(oid: $oid) { ... on Commit { oid url committedDate } }
+	}
+}`;
+
+function loadCreditedCommits() {
+	return CREDITED_COMMITS.flatMap(({ repo, sha }) => {
+		const [owner, name] = repo.split('/');
+		const res = JSON.parse(gh(['api', 'graphql', '-f', `query=${CREDITED_COMMIT_QUERY}`, '-f', `owner=${owner}`, '-f', `name=${name}`, '-f', `oid=${sha}`]));
+		const r = res.data?.repository;
+		const c = r?.object;
+		if (!r || !c || r.isPrivate) return [];
+		return [{ sha: c.oid, url: c.url, committedDate: c.committedDate, repository: r }];
+	});
 }
 
-export function groupContributions(prs) {
+function loadContributions() {
+	const out = gh(['api', 'graphql', '--paginate', '-f', `query=${CONTRIBUTIONS_QUERY}`, '-f', `q=is:pr is:merged author:${OWNER} -user:${OWNER}`, '--jq', '.data.search.nodes[]']);
+	return groupContributions(out.split('\n').filter(Boolean).map((l) => JSON.parse(l)), loadCreditedCommits());
+}
+
+export function groupContributions(prs, credited = []) {
 	const byRepo = new Map();
+	const ensureRepo = (r) => {
+		if (!r || r.isPrivate || r.nameWithOwner.toLowerCase().startsWith(`${OWNER.toLowerCase()}/`)) return null;
+		if (!byRepo.has(r.nameWithOwner)) byRepo.set(r.nameWithOwner, { name: r.nameWithOwner, url: r.url, description: r.description || '', stargazerCount: r.stargazerCount, prs: [], commits: [] });
+		return byRepo.get(r.nameWithOwner);
+	};
 	for (const pr of prs) {
-		const r = pr.repository;
-		if (!r || r.isPrivate || r.nameWithOwner.toLowerCase().startsWith(`${OWNER.toLowerCase()}/`)) continue;
-		if (!byRepo.has(r.nameWithOwner)) byRepo.set(r.nameWithOwner, { name: r.nameWithOwner, url: r.url, description: r.description || '', stargazerCount: r.stargazerCount, prs: [] });
-		byRepo.get(r.nameWithOwner).prs.push({ number: pr.number, url: pr.url, mergedAt: pr.mergedAt });
+		const entry = ensureRepo(pr.repository);
+		if (entry) entry.prs.push({ number: pr.number, url: pr.url, mergedAt: pr.mergedAt });
+	}
+	for (const c of credited) {
+		const entry = ensureRepo(c.repository);
+		if (entry) entry.commits.push({ sha: c.sha, url: c.url, committedDate: c.committedDate });
 	}
 	const list = [...byRepo.values()];
-	for (const c of list) c.prs.sort((a, b) => a.number - b.number);
+	for (const c of list) {
+		c.prs.sort((a, b) => a.number - b.number);
+		c.commits.sort((a, b) => a.sha.localeCompare(b.sha));
+	}
 	return list.sort((a, b) => b.stargazerCount - a.stargazerCount || a.name.localeCompare(b.name));
 }
 
@@ -124,12 +156,25 @@ const longDate = (d) => (d ? new Date(`${d}T00:00:00Z`).toLocaleDateString('en-U
 
 function contributionsSection(list) {
 	const prCount = list.reduce((n, c) => n + c.prs.length, 0);
-	const firstYear = list.flatMap((c) => c.prs.map((p) => p.mergedAt)).sort()[0].slice(0, 4);
-	const row = (c) => `- [${c.name}](${c.url})${stars(c.stargazerCount)}, merged ${c.prs.map((p) => `[#${p.number}](${p.url})`).join(', ')}${c.description ? `: ${clip(c.description)}` : ''}`;
+	const commitCount = list.reduce((n, c) => n + (c.commits?.length || 0), 0);
+	const dates = list.flatMap((c) => [...c.prs.map((p) => p.mergedAt), ...(c.commits || []).map((m) => m.committedDate)]).filter(Boolean).sort();
+	const firstYear = (dates[0] || new Date().toISOString()).slice(0, 4);
+	const parts = (c) => [
+		c.prs.length ? `merged ${c.prs.map((p) => `[#${p.number}](${p.url})`).join(', ')}` : null,
+		c.commits?.length ? `co-authored ${c.commits.map((m) => `[${m.sha.slice(0, 7)}](${m.url})`).join(', ')}` : null,
+	].filter(Boolean).join(', ');
+	const row = (c) => `- [${c.name}](${c.url})${stars(c.stargazerCount)}, ${parts(c)}${c.description ? `: ${clip(c.description)}` : ''}`;
+	const summaryParts = [
+		prCount ? `${lines(prCount)} merged pull ${prCount === 1 ? 'request' : 'requests'}` : null,
+		commitCount ? `${lines(commitCount)} credited ${commitCount === 1 ? 'commit' : 'commits'}` : null,
+	].filter(Boolean).join(' and ');
+	const note = commitCount
+		? 'Every pull request I authored that a maintainer merged outside my own account, plus co-authored upstream commits, read live from GitHub.'
+		: 'Every pull request I authored that a maintainer merged outside my own account, read live from GitHub.';
 	return `
 ## Open-source contributions
 
-${lines(prCount)} merged pull ${prCount === 1 ? 'request' : 'requests'} in ${list.length} ${list.length === 1 ? 'repository' : 'repositories'} maintained by other people and teams, since ${firstYear}. Every pull request I authored that a maintainer merged outside my own account, read live from GitHub.
+${summaryParts} in ${list.length} ${list.length === 1 ? 'repository' : 'repositories'} maintained by other people and teams, since ${firstYear}. ${note}
 
 <details open>
 <summary>${list.length} ${list.length === 1 ? 'repository' : 'repositories'}</summary>
@@ -202,7 +247,13 @@ export function buildProfile(allRepos, { activityData = null, contributions = nu
 
 	const startHereItems = [
 		...featured.map(line),
-		...(contributions || []).slice(0, 4).map((c) => `- [${c.name}](${c.url})${stars(c.stargazerCount)}: merged ${c.prs.map((p) => `[#${p.number}](${p.url})`).join(', ')}${c.description ? `: ${clip(c.description, 110)}` : ''}`),
+		...(contributions || []).slice(0, 4).map((c) => {
+			const work = [
+				c.prs?.length ? `merged ${c.prs.map((p) => `[#${p.number}](${p.url})`).join(', ')}` : null,
+				c.commits?.length ? `co-authored ${c.commits.map((m) => `[${m.sha.slice(0, 7)}](${m.url})`).join(', ')}` : null,
+			].filter(Boolean).join(', ');
+			return `- [${c.name}](${c.url})${stars(c.stargazerCount)}: ${work}${c.description ? `: ${clip(c.description, 110)}` : ''}`;
+		}),
 	];
 
 	const readme = `<h1 align="center">${DISPLAY_NAME}</h1>
@@ -301,7 +352,7 @@ ${
 
 Repositories owned by others where ${OWNER} has merged pull requests:
 
-${contributions.map((c) => `- [${c.name}](${c.url}): ${c.prs.length} merged`).join('\n')}
+${contributions.map((c) => `- [${c.name}](${c.url}): ${[c.prs.length ? `${c.prs.length} merged` : null, c.commits?.length ? `${c.commits.length} co-authored` : null].filter(Boolean).join(', ')}`).join('\n')}
 `
 		: ''
 }`;

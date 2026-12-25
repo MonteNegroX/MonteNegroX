@@ -482,12 +482,17 @@ function topReach(repos, contributions, groups, t) {
 	const ownStarred = repos.filter((r) => r.stargazerCount > 0);
 	const useContributions = ownStarred.length < 4 && contributions?.length;
 	const rows = useContributions
-		? contributions.slice(0, 12).map((c, idx) => ({
-				label: c.name,
-				value: c.stargazerCount,
-				tag: `${fmt(c.stargazerCount)} · ${c.prs.length} PR`,
-				slot: idx % t.series.length,
-			}))
+		? contributions.slice(0, 12).map((c, idx) => {
+				const prs = c.prs?.length || 0;
+				const commits = c.commits?.length || 0;
+				const countTag = [prs ? `${prs} PR` : null, commits ? `${commits} ${commits === 1 ? 'commit' : 'commits'}` : null].filter(Boolean).join(' + ');
+				return {
+					label: c.name,
+					value: c.stargazerCount,
+					tag: `${fmt(c.stargazerCount)} · ${countTag}`,
+					slot: idx % t.series.length,
+				};
+			})
 		: repos.slice(0, 12).map((r) => {
 				const slotOf = new Map();
 				groups.forEach((g) => g.items.forEach((x) => slotOf.set(x.name, g.slot)));
@@ -523,9 +528,12 @@ function topReach(repos, contributions, groups, t) {
 <circle cx="${xv}" cy="${y}" r="6.5" fill="${c}" stroke="${t.surface}" stroke-width="2">${anim('cx')}</circle>
 <text x="${xv + 12}" y="${y + 4}" fill="${t.sub}" font-size="12" font-weight="600">${esc(r.tag)}<animate attributeName="x" from="${x0 + 12}" to="${xv + 12}" dur="1.3s" begin="${begin}" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/></text>`;
 	});
+	const hasCommits = useContributions && contributions.some((c) => c.commits?.length);
 	const title = useContributions ? 'Open-source reach' : 'Most-starred';
 	const sub = useContributions
-		? 'External repositories with merged pull requests, by upstream stars on a log scale.'
+		? hasCommits
+			? 'External repositories with merged PRs or credited commits, by upstream stars on a log scale.'
+			: 'External repositories with merged pull requests, by upstream stars on a log scale.'
 		: 'Stars per repository on a log scale, colored by section.';
 	return svg(
 		W,

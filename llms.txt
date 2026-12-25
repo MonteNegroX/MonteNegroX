@@ -25,12 +25,13 @@
 
 Repositories owned by others where MonteNegroX has merged pull requests:
 
-- [koala73/worldmonitor](https://github.com/koala73/worldmonitor): 1 merged
 - [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute): 1 merged
+- [koala73/worldmonitor](https://github.com/koala73/worldmonitor): 1 merged
 - [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill): 1 merged
 - [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher): 1 merged
 - [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi): 1 merged
 - [agegr/pi-web](https://github.com/agegr/pi-web): 1 merged
 - [kukuvm/kuku-remote](https://github.com/kukuvm/kuku-remote): 1 merged
 - [DefiLlama/DefiLlama-Adapters](https://github.com/DefiLlama/DefiLlama-Adapters): 1 merged
+- [ANDRETRIPOL/OpenGhost](https://github.com/ANDRETRIPOL/OpenGhost): 1 co-authored
 - [DefiLlama/dimension-adapters](https://github.com/DefiLlama/dimension-adapters): 1 merged
