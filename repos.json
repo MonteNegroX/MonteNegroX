@@ -190,6 +190,16 @@
 		"homepage": "https://gptr.dev"
 	},
 	{
+		"name": "OpenGhost",
+		"url": "https://github.com/MonteNegroX/OpenGhost",
+		"description": "Open desktop AI agent for Windows, macOS and Linux, written from scratch: its own agent engine, its own browser tooling and its own drawing...",
+		"topics": [],
+		"language": "JavaScript",
+		"stars": 0,
+		"fork": true,
+		"homepage": "https://openghost.tech/"
+	},
+	{
 		"name": "WrenAI",
 		"url": "https://github.com/MonteNegroX/WrenAI",
 		"description": "GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language...",
@@ -248,16 +258,6 @@
 		"stars": 0,
 		"fork": true,
 		"homepage": "https://octop.cloud"
-	},
-	{
-		"name": "OpenGhost",
-		"url": "https://github.com/MonteNegroX/OpenGhost",
-		"description": "Open desktop AI agent for Windows, macOS and Linux, written from scratch: its own agent engine, its own browser tooling and its own drawing...",
-		"topics": [],
-		"language": "JavaScript",
-		"stars": 0,
-		"fork": true,
-		"homepage": "https://openghost.tech/"
 	},
 	{
 		"name": "ACE-Music-V1-Flash",
