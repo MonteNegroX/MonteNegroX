@@ -20,6 +20,16 @@
 		"homepage": "https://gacha-capsule.vercel.app"
 	},
 	{
+		"name": "t3code",
+		"url": "https://github.com/MonteNegroX/t3code",
+		"description": "The best way to control Claude Code, Codex and more from any computer or phone",
+		"topics": [],
+		"language": "TypeScript",
+		"stars": 0,
+		"fork": true,
+		"homepage": "https://t3.codes"
+	},
+	{
 		"name": "MoneyPrinterTurbo",
 		"url": "https://github.com/MonteNegroX/MoneyPrinterTurbo",
 		"description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",

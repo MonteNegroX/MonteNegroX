@@ -1,6 +1,6 @@
 # MonteNegroX (pazhik)
 
-> Software by pazhik (@MonteNegroX): AI agents, DeFi tooling, and on-chain applications. 40 public repositories (2 original, 38 forks).
+> Software by pazhik (@MonteNegroX): AI agents, DeFi tooling, and on-chain applications. 41 public repositories (2 original, 39 forks).
 
 ## Catalog
 
@@ -14,7 +14,7 @@
 - AI agents & memory: 14 repositories
 - Browser automation & scraping: 6 repositories
 - Local inference & self-hosted: 7 repositories
-- Gaming & experiments: 8 repositories
+- Gaming & experiments: 9 repositories
 
 ## Original projects
 
