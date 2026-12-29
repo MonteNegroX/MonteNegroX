@@ -1,6 +1,6 @@
 # MonteNegroX (pazhik)
 
-> Software by pazhik (@MonteNegroX): AI agents, DeFi tooling, and on-chain applications. 41 public repositories (2 original, 39 forks).
+> Software by pazhik (@MonteNegroX): AI agents, DeFi tooling, and on-chain applications. 42 public repositories (3 original, 39 forks).
 
 ## Catalog
 
@@ -9,7 +9,7 @@
 
 ## Sections
 
-- Original projects: 2 repositories
+- Original projects: 3 repositories
 - DeFi & on-chain tooling: 3 repositories
 - AI agents & memory: 14 repositories
 - Browser automation & scraping: 6 repositories
@@ -20,6 +20,7 @@
 
 - [frame-ambassadors](https://github.com/MonteNegroX/frame-ambassadors): Agentic KOL campaign platform with Solana escrow
 - [gacha-capsule](https://github.com/MonteNegroX/gacha-capsule): Next.js site and pack worker for Capsule: $25 graded packs & Garage Packs with USDG on Robinhood Chain and USDC on...
+- [tab-organizer-privacy](https://github.com/MonteNegroX/tab-organizer-privacy): Privacy policy of the Tab Organizer browser extension
 
 ## Contributions
 

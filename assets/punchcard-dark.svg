@@ -8,7 +8,7 @@
 <text x="60" y="132" fill="#9198a1" font-size="12" text-anchor="end">Tue</text><line x1="74" y1="128" x2="876" y2="128" stroke="#30363d" stroke-opacity="0.5"/>
 <circle class="p" style="animation-delay:0.27s" cx="224.4" cy="128" r="5.1" fill="#3987e5" fill-opacity="0.43"/>
 <circle class="p" style="animation-delay:0.42s" cx="391.5" cy="128" r="8.9" fill="#3987e5" fill-opacity="0.59"/>
-<circle class="p" style="animation-delay:0.54s" cx="525.1" cy="128" r="11.5" fill="#3987e5" fill-opacity="0.76"/>
+<circle class="p" style="animation-delay:0.54s" cx="525.1" cy="128" r="12.6" fill="#3987e5" fill-opacity="0.84"/>
 <text x="60" y="164" fill="#9198a1" font-size="12" text-anchor="end">Wed</text><line x1="74" y1="160" x2="876" y2="160" stroke="#30363d" stroke-opacity="0.5"/>
 <circle class="p" style="animation-delay:0.59s" cx="525.1" cy="160" r="14.5" fill="#3987e5" fill-opacity="1"/>
 <circle class="p" style="animation-delay:0.86s" cx="825.9" cy="160" r="7.3" fill="#3987e5" fill-opacity="0.51"/>

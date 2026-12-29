@@ -20,6 +20,16 @@
 		"homepage": "https://gacha-capsule.vercel.app"
 	},
 	{
+		"name": "tab-organizer-privacy",
+		"url": "https://github.com/MonteNegroX/tab-organizer-privacy",
+		"description": "Privacy policy of the Tab Organizer browser extension",
+		"topics": [],
+		"language": "HTML",
+		"stars": 0,
+		"fork": false,
+		"homepage": null
+	},
+	{
 		"name": "t3code",
 		"url": "https://github.com/MonteNegroX/t3code",
 		"description": "The best way to control Claude Code, Codex and more from any computer or phone",

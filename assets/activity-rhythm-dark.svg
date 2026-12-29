@@ -13,7 +13,7 @@
 <text x="60" y="132" fill="#9198a1" font-size="12" text-anchor="end">Tue</text><line x1="74" y1="128" x2="876" y2="128" stroke="#30363d" stroke-opacity="0.5"/>
 <circle class="p" style="animation-delay:0.48s" cx="458.3" cy="128" r="4.8" fill="#3987e5" fill-opacity="0.42"/>
 <circle class="p" style="animation-delay:0.51s" cx="491.7" cy="128" r="9.7" fill="#3987e5" fill-opacity="0.64"/>
-<circle class="p" style="animation-delay:0.54s" cx="525.1" cy="128" r="4.8" fill="#3987e5" fill-opacity="0.42"/>
+<circle class="p" style="animation-delay:0.54s" cx="525.1" cy="128" r="8.4" fill="#3987e5" fill-opacity="0.57"/>
 <circle class="p" style="animation-delay:0.57s" cx="558.5" cy="128" r="6.8" fill="#3987e5" fill-opacity="0.49"/>
 <circle class="p" style="animation-delay:0.6s" cx="592" cy="128" r="4.8" fill="#3987e5" fill-opacity="0.42"/>
 <circle class="p" style="animation-delay:0.63s" cx="625.4" cy="128" r="4.8" fill="#3987e5" fill-opacity="0.42"/>
