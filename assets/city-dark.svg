@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 473" width="900" height="473" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 475" width="900" height="475" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
 <title id="t">Repo city</title>
 <desc id="d">An isometric city with one tower per repository across 6 districts.</desc>
 <style>.b{transform-box:fill-box;transform-origin:50% 100%;animation:rise 1.3s cubic-bezier(.2,.85,.25,1) both}@keyframes rise{from{transform:scaleY(0);opacity:0}to{transform:scaleY(1);opacity:1}}</style>
 <text x="24" y="36" fill="#e6edf3" font-size="19" font-weight="700">Repo city</text>
-<text x="24" y="57" fill="#9198a1" font-size="12.5">42 towers, one per repository. Height reflects project origin and codebase scale; each district is a catalog section.</text>
+<text x="24" y="57" fill="#9198a1" font-size="12.5">43 towers, one per repository. Height reflects project origin and codebase scale; each district is a catalog section.</text>
 <g transform="translate(225.4 179.9) scale(1.15)">
 <polygon points="11.2,50.4 54.4,58.3 54.4,62.5 11.2,54.7" fill="#30363d" fill-opacity="0.9"/><polygon points="26.9,28.9 70.1,36.7 54.4,58.3 11.2,50.4" fill="#30363d" fill-opacity="0.45" stroke="#3987e5" stroke-opacity="0.5"/>
 <polygon points="171,79.5 214.1,87.4 214.1,91.6 171,83.8" fill="#30363d" fill-opacity="0.9"/><polygon points="186.7,57.9 229.8,65.8 214.1,87.4 171,79.5" fill="#30363d" fill-opacity="0.45" stroke="#d95926" stroke-opacity="0.5"/>
 <polygon points="308.9,113.7 384,127.3 384,131.6 308.9,117.9" fill="#30363d" fill-opacity="0.9"/><polygon points="336.3,76.1 411.3,89.8 384,127.3 308.9,113.7" fill="#30363d" fill-opacity="0.45" stroke="#199e70" stroke-opacity="0.5"/>
 <polygon points="-69.4,148.8 -10.3,159.6 -10.3,163.8 -69.4,153.1" fill="#30363d" fill-opacity="0.9"/><polygon points="-47.9,119.3 11.2,130 -10.3,159.6 -69.4,148.8" fill="#30363d" fill-opacity="0.45" stroke="#c98500" stroke-opacity="0.5"/>
 <polygon points="90.3,177.9 149.4,188.7 149.4,192.9 90.3,182.1" fill="#30363d" fill-opacity="0.9"/><polygon points="111.8,148.3 170.9,159.1 149.4,188.7 90.3,177.9" fill="#30363d" fill-opacity="0.45" stroke="#d55181" stroke-opacity="0.5"/>
-<polygon points="250.1,207 309.2,217.7 309.2,222 250.1,211.2" fill="#30363d" fill-opacity="0.9"/><polygon points="271.6,177.4 330.7,188.2 309.2,217.7 250.1,207" fill="#30363d" fill-opacity="0.45" stroke="#008300" stroke-opacity="0.5"/>
+<polygon points="239.2,209.5 314.2,223.2 314.2,227.4 239.2,213.8" fill="#30363d" fill-opacity="0.9"/><polygon points="266.5,172 341.6,185.6 314.2,223.2 239.2,209.5" fill="#30363d" fill-opacity="0.45" stroke="#008300" stroke-opacity="0.5"/>
 <g class="b" style="animation-delay:0.15s"><polygon points="43.2,36.4 39.1,41.9 39.1,-25.5 43.2,-31.1" fill="#275c9c"/><polygon points="27.9,39.9 39.1,41.9 39.1,-25.5 27.9,-27.5" fill="#3987e5"/><polygon points="32,-33.1 43.2,-31.1 39.1,-25.5 27.9,-27.5" fill="#74abed"/></g>
 <g class="b" style="animation-delay:0.17s"><polygon points="59.2,39.3 55.1,44.9 55.1,-5.7 59.2,-11.3" fill="#275c9c"/><polygon points="43.9,42.8 55.1,44.9 55.1,-5.7 43.9,-7.7" fill="#3987e5"/><polygon points="48,-13.3 59.2,-11.3 55.1,-5.7 43.9,-7.7" fill="#74abed"/></g>
-<g class="b" style="animation-delay:0.19s"><polygon points="37.4,44.3 33.3,49.9 33.3,18.3 37.4,12.7" fill="#275c9c"/><polygon points="22.1,47.9 33.3,49.9 33.3,18.3 22.1,16.2" fill="#3987e5"/><polygon points="26.2,10.7 37.4,12.7 33.3,18.3 22.1,16.2" fill="#74abed"/></g>
+<g class="b" style="animation-delay:0.19s"><polygon points="37.4,44.3 33.3,49.9 33.3,18.2 37.4,12.6" fill="#275c9c"/><polygon points="22.1,47.9 33.3,49.9 33.3,18.2 22.1,16.2" fill="#3987e5"/><polygon points="26.2,10.6 37.4,12.6 33.3,18.2 22.1,16.2" fill="#74abed"/></g>
 <g class="b" style="animation-delay:0.25s"><polygon points="202.9,65.4 198.9,71 198.9,36.2 202.9,30.6" fill="#943d1a"/><polygon points="187.7,69 198.9,71 198.9,36.2 187.7,34.2" fill="#d95926"/><polygon points="191.8,28.6 202.9,30.6 198.9,36.2 187.7,34.2" fill="#e48b67"/></g>
 <g class="b" style="animation-delay:0.27s"><polygon points="218.9,68.3 214.8,73.9 214.8,42.7 218.9,37.1" fill="#943d1a"/><polygon points="203.7,71.9 214.8,73.9 214.8,42.7 203.7,40.6" fill="#d95926"/><polygon points="207.7,35 218.9,37.1 214.8,42.7 203.7,40.6" fill="#e48b67"/></g>
 <g class="b" style="animation-delay:0.29s"><polygon points="197.1,73.4 193.1,79 193.1,54.6 197.1,49" fill="#943d1a"/><polygon points="181.9,77 193.1,79 193.1,54.6 181.9,52.6" fill="#d95926"/><polygon points="185.9,47 197.1,49 193.1,54.6 181.9,52.6" fill="#e48b67"/></g>
@@ -44,21 +44,22 @@
 <g class="b" style="animation-delay:0.63s"><polygon points="138.2,166.7 134.2,172.3 134.2,140.3 138.2,134.7" fill="#913758"/><polygon points="123,170.3 134.2,172.3 134.2,140.3 123,138.2" fill="#d55181"/><polygon points="127.1,132.6 138.2,134.7 134.2,140.3 123,138.2" fill="#e285a7"/></g>
 <g class="b" style="animation-delay:0.65s"><polygon points="154.2,169.6 150.1,175.2 150.1,147.4 154.2,141.8" fill="#913758"/><polygon points="139,173.2 150.1,175.2 150.1,147.4 139,145.4" fill="#d55181"/><polygon points="143,139.8 154.2,141.8 150.1,147.4 139,145.4" fill="#e285a7"/></g>
 <g class="b" style="animation-delay:0.67s"><polygon points="116.5,171.8 112.4,177.4 112.4,153.8 116.5,148.2" fill="#913758"/><polygon points="101.2,175.4 112.4,177.4 112.4,153.8 101.2,151.8" fill="#d55181"/><polygon points="105.3,146.2 116.5,148.2 112.4,153.8 101.2,151.8" fill="#e285a7"/></g>
-<g class="b" style="animation-delay:0.65s"><polygon points="287.8,184.9 283.8,190.5 283.8,144.5 287.8,138.9" fill="#005900"/><polygon points="272.6,188.5 283.8,190.5 283.8,144.5 272.6,142.5" fill="#008300"/><polygon points="276.6,136.9 287.8,138.9 283.8,144.5 272.6,142.5" fill="#4da84d"/></g>
-<g class="b" style="animation-delay:0.67s"><polygon points="303.8,187.8 299.7,193.4 299.7,152 303.8,146.4" fill="#005900"/><polygon points="288.6,191.4 299.7,193.4 299.7,152 288.6,149.9" fill="#008300"/><polygon points="292.6,144.3 303.8,146.4 299.7,152 288.6,149.9" fill="#4da84d"/></g>
-<g class="b" style="animation-delay:0.69s"><polygon points="319.8,190.7 315.7,196.3 315.7,160.9 319.8,155.3" fill="#005900"/><polygon points="304.5,194.3 315.7,196.3 315.7,160.9 304.5,158.9" fill="#008300"/><polygon points="308.6,153.3 319.8,155.3 315.7,160.9 304.5,158.9" fill="#4da84d"/></g>
-<g class="b" style="animation-delay:0.71s"><polygon points="282,192.9 277.9,198.5 277.9,165.3 282,159.7" fill="#005900"/><polygon points="266.8,196.4 277.9,198.5 277.9,165.3 266.8,163.3" fill="#008300"/><polygon points="270.8,157.7 282,159.7 277.9,165.3 266.8,163.3" fill="#4da84d"/></g>
-<g class="b" style="animation-delay:0.73s"><polygon points="298,195.8 293.9,201.4 293.9,169.2 298,163.6" fill="#005900"/><polygon points="282.7,199.3 293.9,201.4 293.9,169.2 282.7,167.2" fill="#008300"/><polygon points="286.8,161.6 298,163.6 293.9,169.2 282.7,167.2" fill="#4da84d"/></g>
-<g class="b" style="animation-delay:0.75s"><polygon points="314,198.7 309.9,204.3 309.9,174.4 314,168.8" fill="#005900"/><polygon points="298.7,202.3 309.9,204.3 309.9,174.4 298.7,172.3" fill="#008300"/><polygon points="302.8,166.8 314,168.8 309.9,174.4 298.7,172.3" fill="#4da84d"/></g>
-<g class="b" style="animation-delay:0.77s"><polygon points="276.2,200.9 272.1,206.5 272.1,178.4 276.2,172.8" fill="#005900"/><polygon points="260.9,204.4 272.1,206.5 272.1,178.4 260.9,176.3" fill="#008300"/><polygon points="265,170.7 276.2,172.8 272.1,178.4 260.9,176.3" fill="#4da84d"/></g>
-<g class="b" style="animation-delay:0.79s"><polygon points="292.2,203.8 288.1,209.4 288.1,181.4 292.2,175.8" fill="#005900"/><polygon points="276.9,207.3 288.1,209.4 288.1,181.4 276.9,179.3" fill="#008300"/><polygon points="281,173.7 292.2,175.8 288.1,181.4 276.9,179.3" fill="#4da84d"/></g>
-<g class="b" style="animation-delay:0.81s"><polygon points="308.2,206.7 304.1,212.3 304.1,194.7 308.2,189.2" fill="#005900"/><polygon points="292.9,210.2 304.1,212.3 304.1,194.7 292.9,192.7" fill="#008300"/><polygon points="297,187.1 308.2,189.2 304.1,194.7 292.9,192.7" fill="#4da84d"/></g>
+<g class="b" style="animation-delay:0.65s"><polygon points="282.8,179.5 278.7,185 278.7,139.1 282.8,133.5" fill="#005900"/><polygon points="267.5,183 278.7,185 278.7,139.1 267.5,137" fill="#008300"/><polygon points="271.6,131.5 282.8,133.5 278.7,139.1 267.5,137" fill="#4da84d"/></g>
+<g class="b" style="animation-delay:0.67s"><polygon points="298.7,182.4 294.7,187.9 294.7,146.5 298.7,140.9" fill="#005900"/><polygon points="283.5,185.9 294.7,187.9 294.7,146.5 283.5,144.5" fill="#008300"/><polygon points="287.5,138.9 298.7,140.9 294.7,146.5 283.5,144.5" fill="#4da84d"/></g>
+<g class="b" style="animation-delay:0.69s"><polygon points="314.7,185.3 310.6,190.9 310.6,154.6 314.7,149" fill="#005900"/><polygon points="299.4,188.8 310.6,190.9 310.6,154.6 299.4,152.5" fill="#008300"/><polygon points="303.5,146.9 314.7,149 310.6,154.6 299.4,152.5" fill="#4da84d"/></g>
+<g class="b" style="animation-delay:0.73s"><polygon points="276.9,187.4 272.9,193 272.9,159.9 276.9,154.3" fill="#005900"/><polygon points="261.7,191 272.9,193 272.9,159.9 261.7,157.8" fill="#008300"/><polygon points="265.8,152.2 276.9,154.3 272.9,159.9 261.7,157.8" fill="#4da84d"/></g>
+<g class="b" style="animation-delay:0.71s"><polygon points="330.7,188.2 326.6,193.8 326.6,158.4 330.7,152.8" fill="#005900"/><polygon points="315.4,191.7 326.6,193.8 326.6,158.4 315.4,156.4" fill="#008300"/><polygon points="319.5,150.8 330.7,152.8 326.6,158.4 315.4,156.4" fill="#4da84d"/></g>
+<g class="b" style="animation-delay:0.75s"><polygon points="292.9,190.3 288.8,195.9 288.8,163.7 292.9,158.2" fill="#005900"/><polygon points="277.7,193.9 288.8,195.9 288.8,163.7 277.7,161.7" fill="#008300"/><polygon points="281.7,156.1 292.9,158.2 288.8,163.7 277.7,161.7" fill="#4da84d"/></g>
+<g class="b" style="animation-delay:0.77s"><polygon points="308.9,193.3 304.8,198.8 304.8,168.9 308.9,163.3" fill="#005900"/><polygon points="293.6,196.8 304.8,198.8 304.8,168.9 293.6,166.9" fill="#008300"/><polygon points="297.7,161.3 308.9,163.3 304.8,168.9 293.6,166.9" fill="#4da84d"/></g>
+<g class="b" style="animation-delay:0.81s"><polygon points="271.1,195.4 267.1,201 267.1,173 271.1,167.4" fill="#005900"/><polygon points="255.9,199 267.1,201 267.1,173 255.9,171" fill="#008300"/><polygon points="259.9,165.4 271.1,167.4 267.1,173 255.9,171" fill="#4da84d"/></g>
+<g class="b" style="animation-delay:0.79s"><polygon points="324.9,196.2 320.8,201.8 320.8,173.6 324.9,168" fill="#005900"/><polygon points="309.6,199.7 320.8,201.8 320.8,173.6 309.6,171.6" fill="#008300"/><polygon points="313.7,166 324.9,168 320.8,173.6 309.6,171.6" fill="#4da84d"/></g>
+<g class="b" style="animation-delay:0.83s"><polygon points="287.1,198.3 283,203.9 283,186.4 287.1,180.8" fill="#005900"/><polygon points="271.8,201.9 283,203.9 283,186.4 271.8,184.4" fill="#008300"/><polygon points="275.9,178.8 287.1,180.8 283,186.4 271.8,184.4" fill="#4da84d"/></g>
 <text x="11.2" y="72.7" fill="#e6edf3" font-size="12.5" font-weight="600" stroke="#0d1117" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Original projects <tspan fill="#9198a1" font-weight="400">3</tspan></text>
 <text x="171" y="101.8" fill="#e6edf3" font-size="12.5" font-weight="600" stroke="#0d1117" stroke-width="4" stroke-linejoin="round" paint-order="stroke">DeFi &amp; on-chain tooling <tspan fill="#9198a1" font-weight="400">3</tspan></text>
 <text x="308.9" y="135.9" fill="#e6edf3" font-size="12.5" font-weight="600" stroke="#0d1117" stroke-width="4" stroke-linejoin="round" paint-order="stroke">AI agents &amp; memory <tspan fill="#9198a1" font-weight="400">14</tspan></text>
 <text x="-69.4" y="171.1" fill="#e6edf3" font-size="12.5" font-weight="600" stroke="#0d1117" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Browser automation &amp; scraping <tspan fill="#9198a1" font-weight="400">6</tspan></text>
 <text x="90.3" y="200.1" fill="#e6edf3" font-size="12.5" font-weight="600" stroke="#0d1117" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Local inference &amp; self-hosted <tspan fill="#9198a1" font-weight="400">7</tspan></text>
-<text x="250.1" y="229.2" fill="#e6edf3" font-size="12.5" font-weight="600" stroke="#0d1117" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Gaming &amp; experiments <tspan fill="#9198a1" font-weight="400">9</tspan></text>
+<text x="239.2" y="231.8" fill="#e6edf3" font-size="12.5" font-weight="600" stroke="#0d1117" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Gaming &amp; experiments <tspan fill="#9198a1" font-weight="400">10</tspan></text>
 <line x1="35.6" y1="-32.3" x2="35.6" y2="-49.3" stroke="#9198a1" stroke-opacity="0.7"/>
 <circle cx="35.6" cy="-29.3" r="3" fill="#3987e5"><animate attributeName="r" values="3;9;3" dur="2.4s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0.9" dur="2.4s" begin="0s" repeatCount="indefinite"/></circle>
 <circle cx="35.6" cy="-29.3" r="2.5" fill="#3987e5" stroke="#0d1117"/>
@@ -69,11 +70,11 @@
 <circle cx="51.5" cy="-9.5" r="2.5" fill="#3987e5" stroke="#0d1117"/>
 <rect x="-12.6" y="-92.5" width="128.2" height="21" rx="10.5" fill="#0d1117" fill-opacity="0.92" stroke="#3987e5" stroke-opacity="0.8"/>
 <text x="51.5" y="-77.5" fill="#e6edf3" font-size="11.5" font-weight="600" text-anchor="middle">gacha-capsule <tspan fill="#9198a1" font-weight="400">own</tspan></text>
-<line x1="29.7" y1="11.5" x2="29.7" y2="-5.5" stroke="#9198a1" stroke-opacity="0.7"/>
-<circle cx="29.7" cy="14.5" r="3" fill="#3987e5"><animate attributeName="r" values="3;9;3" dur="2.4s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0.9" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></circle>
-<circle cx="29.7" cy="14.5" r="2.5" fill="#3987e5" stroke="#0d1117"/>
-<rect x="-60.8" y="-26.5" width="181" height="21" rx="10.5" fill="#0d1117" fill-opacity="0.92" stroke="#3987e5" stroke-opacity="0.8"/>
-<text x="29.7" y="-11.5" fill="#e6edf3" font-size="11.5" font-weight="600" text-anchor="middle">tab-organizer-privacy <tspan fill="#9198a1" font-weight="400">own</tspan></text>
+<line x1="29.7" y1="11.4" x2="29.7" y2="-5.6" stroke="#9198a1" stroke-opacity="0.7"/>
+<circle cx="29.7" cy="14.4" r="3" fill="#3987e5"><animate attributeName="r" values="3;9;3" dur="2.4s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0.9" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></circle>
+<circle cx="29.7" cy="14.4" r="2.5" fill="#3987e5" stroke="#0d1117"/>
+<rect x="-60.8" y="-26.6" width="181" height="21" rx="10.5" fill="#0d1117" fill-opacity="0.92" stroke="#3987e5" stroke-opacity="0.8"/>
+<text x="29.7" y="-11.6" fill="#e6edf3" font-size="11.5" font-weight="600" text-anchor="middle">tab-organizer-privacy <tspan fill="#9198a1" font-weight="400">own</tspan></text>
 <line x1="344.9" y1="39.9" x2="344.9" y2="22.9" stroke="#9198a1" stroke-opacity="0.7"/>
 <circle cx="344.9" cy="42.9" r="3" fill="#199e70"><animate attributeName="r" values="3;9;3" dur="2.4s" begin="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0.9" dur="2.4s" begin="2s" repeatCount="indefinite"/></circle>
 <circle cx="344.9" cy="42.9" r="2.5" fill="#199e70" stroke="#0d1117"/>
@@ -84,10 +85,10 @@
 <circle cx="120.5" cy="115.1" r="2.5" fill="#d55181" stroke="#0d1117"/>
 <rect x="33.3" y="38.1" width="174.4" height="21" rx="10.5" fill="#0d1117" fill-opacity="0.92" stroke="#d55181" stroke-opacity="0.8"/>
 <text x="120.5" y="53.1" fill="#e6edf3" font-size="11.5" font-weight="600" text-anchor="middle">MoneyPrinterTurbo <tspan fill="#9198a1" font-weight="400">Python</tspan></text>
-<line x1="280.2" y1="137.7" x2="280.2" y2="84.7" stroke="#9198a1" stroke-opacity="0.7"/>
-<circle cx="280.2" cy="140.7" r="3" fill="#008300"><animate attributeName="r" values="3;9;3" dur="2.4s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0.9" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle>
-<circle cx="280.2" cy="140.7" r="2.5" fill="#008300" stroke="#0d1117"/>
-<rect x="216.1" y="63.7" width="128.2" height="21" rx="10.5" fill="#0d1117" fill-opacity="0.92" stroke="#008300" stroke-opacity="0.8"/>
-<text x="280.2" y="78.7" fill="#e6edf3" font-size="11.5" font-weight="600" text-anchor="middle">t3code <tspan fill="#9198a1" font-weight="400">TypeScript</tspan></text>
+<line x1="275.1" y1="132.3" x2="275.1" y2="85.3" stroke="#9198a1" stroke-opacity="0.7"/>
+<circle cx="275.1" cy="135.3" r="3" fill="#008300"><animate attributeName="r" values="3;9;3" dur="2.4s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0.9" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle cx="275.1" cy="135.3" r="2.5" fill="#008300" stroke="#0d1117"/>
+<rect x="211" y="64.3" width="128.2" height="21" rx="10.5" fill="#0d1117" fill-opacity="0.92" stroke="#008300" stroke-opacity="0.8"/>
+<text x="275.1" y="79.3" fill="#e6edf3" font-size="11.5" font-weight="600" text-anchor="middle">t3code <tspan fill="#9198a1" font-weight="400">TypeScript</tspan></text>
 </g>
 </svg>

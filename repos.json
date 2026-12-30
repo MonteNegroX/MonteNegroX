@@ -150,6 +150,16 @@
 		"homepage": "https://aider.chat/"
 	},
 	{
+		"name": "atonacht-revival",
+		"url": "https://github.com/MonteNegroX/atonacht-revival",
+		"description": "Atonacht rebuilt on the quiet-md engine: plain .md vaults, task layer, no accounts, no cloud service",
+		"topics": [],
+		"language": "Rust",
+		"stars": 0,
+		"fork": true,
+		"homepage": null
+	},
+	{
 		"name": "cs2-inventory-simulator",
 		"url": "https://github.com/MonteNegroX/cs2-inventory-simulator",
 		"description": "A Counter-Strike 2 Inventory Simulator",

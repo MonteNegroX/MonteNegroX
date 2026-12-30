@@ -18,6 +18,7 @@
 <circle class="p" style="animation-delay:0.6s" cx="592" cy="128" r="4.8" fill="#3987e5" fill-opacity="0.42"/>
 <circle class="p" style="animation-delay:0.63s" cx="625.4" cy="128" r="4.8" fill="#3987e5" fill-opacity="0.42"/>
 <text x="60" y="164" fill="#9198a1" font-size="12" text-anchor="end">Wed</text><line x1="74" y1="160" x2="876" y2="160" stroke="#30363d" stroke-opacity="0.5"/>
+<circle class="p" style="animation-delay:0.47s" cx="391.5" cy="160" r="4.8" fill="#3987e5" fill-opacity="0.42"/>
 <circle class="p" style="animation-delay:0.59s" cx="525.1" cy="160" r="4.8" fill="#3987e5" fill-opacity="0.42"/>
 <circle class="p" style="animation-delay:0.62s" cx="558.5" cy="160" r="4.8" fill="#3987e5" fill-opacity="0.42"/>
 <circle class="p" style="animation-delay:0.65s" cx="592" cy="160" r="4.8" fill="#3987e5" fill-opacity="0.42"/>
