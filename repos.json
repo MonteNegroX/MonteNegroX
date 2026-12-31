@@ -290,6 +290,16 @@
 		"homepage": "https://octop.cloud"
 	},
 	{
+		"name": "awesome-mac",
+		"url": "https://github.com/MonteNegroX/awesome-mac",
+		"description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy...",
+		"topics": [],
+		"language": "Swift",
+		"stars": 0,
+		"fork": true,
+		"homepage": "https://git.io/macx"
+	},
+	{
 		"name": "ACE-Music-V1-Flash",
 		"url": "https://github.com/MonteNegroX/ACE-Music-V1-Flash",
 		"description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an...",

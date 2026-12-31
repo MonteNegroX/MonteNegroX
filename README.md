@@ -1,16 +1,16 @@
 <h1 align="center">pazhik</h1>
 
-<p align="center"><b>I build AI agents, DeFi tooling, and on-chain applications (MonteNegroX).</b><br/>43 public repositories (3 original, 40 open-source forks) and 9 merged upstream PRs.</p>
+<p align="center"><b>I build AI agents, DeFi tooling, and on-chain applications (MonteNegroX).</b><br/>44 public repositories (3 original, 41 open-source forks) and 10 merged upstream PRs.</p>
 
 <p align="center">
 <a href="https://github.com/MonteNegroX?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/MonteNegroX?style=for-the-badge&logo=github&label=followers"/></a>
-<a href="https://github.com/MonteNegroX?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/repositories-43-6250d6?style=for-the-badge&logo=github"/></a>
+<a href="https://github.com/MonteNegroX?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/repositories-44-6250d6?style=for-the-badge&logo=github"/></a>
 <a href="https://twitter.com/pazhik_ido"><img alt="X @pazhik_ido" src="https://img.shields.io/badge/X-@pazhik__ido-000000?style=for-the-badge&logo=x"/></a>
 <a href="https://linkedin.com/in/eremenko-defi"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-eremenko--defi-0A66C2?style=for-the-badge&logo=linkedin"/></a>
 <a href="https://www.youtube.com/@cryptoXforest"><img alt="YouTube @cryptoXforest" src="https://img.shields.io/badge/YouTube-@cryptoXforest-FF0000?style=for-the-badge&logo=youtube"/></a>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"/><img alt="43 repositories, 3 original, 9 merged PRs" src="./assets/stats-light.svg" width="100%"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"/><img alt="44 repositories, 3 original, 10 merged PRs" src="./assets/stats-light.svg" width="100%"/></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/planet-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/planet-light.svg"/><img alt="A rotating 3D planet with one point per repository, colored by section" src="./assets/planet-light.svg" width="100%"/></picture></p>
 
@@ -29,10 +29,10 @@ Core stack: **TypeScript**, **Python**, **React / Next.js**, **Node.js**, **Sola
 - [frame-ambassadors](https://github.com/MonteNegroX/frame-ambassadors) ★1: Agentic KOL campaign platform with Solana escrow
 - [gacha-capsule](https://github.com/MonteNegroX/gacha-capsule): Next.js site and pack worker for Capsule: $25 graded packs & Garage Packs with USDG on Robinhood Chain and USDC on Hyperliquid.
 - [tab-organizer-privacy](https://github.com/MonteNegroX/tab-organizer-privacy): Privacy policy of the Tab Organizer browser extension
-- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) ★97994: merged [#8217](https://github.com/cheaper-inference/OmniRoute/pull/8217): ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible...
-- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) ★96545: merged [#5865](https://github.com/koala73/worldmonitor/pull/5865): Open-source real-time global intelligence dashboard, REST API, and MCP server: live geopolitics, conflicts...
-- [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) ★41341: merged [#147](https://github.com/virgiliojr94/book-to-skill/pull/147): Turn books and documents into structured, on-demand Agent Skills: ready to study, reference, and apply...
-- [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) ★31411: merged [#2083](https://github.com/assafelovic/gpt-researcher/pull/2083): An autonomous agent that conducts deep research on any data using any LLM providers
+- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) ★98336: merged [#8217](https://github.com/cheaper-inference/OmniRoute/pull/8217): ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible...
+- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) ★96644: merged [#5865](https://github.com/koala73/worldmonitor/pull/5865): Open-source real-time global intelligence dashboard, REST API, and MCP server: live geopolitics, conflicts...
+- [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) ★41414: merged [#147](https://github.com/virgiliojr94/book-to-skill/pull/147): Turn books and documents into structured, on-demand Agent Skills: ready to study, reference, and apply...
+- [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) ★31426: merged [#2083](https://github.com/assafelovic/gpt-researcher/pull/2083): An autonomous agent that conducts deep research on any data using any LLM providers
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/top-stars-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/top-stars-light.svg"/><img alt="Open-source reach across external repositories with merged pull requests" src="./assets/top-stars-light.svg" width="100%"/></picture>
 
@@ -49,7 +49,7 @@ Every chart below is rendered from the live GitHub listing each time the catalog
 
 ## How I build
 
-Pulled from the GitHub API on December 30, 2026. Contribution counts and streaks include private repositories as counts only. Lines and hours come from public non-fork repositories, with any commit over 20,000 changed lines left out as a bulk import. Hours are not a stopwatch: a day counts each clock hour (UTC) in which at least one commit landed, so it cannot pass 24.
+Pulled from the GitHub API on December 31, 2026. Contribution counts and streaks include private repositories as counts only. Lines and hours come from public non-fork repositories, with any commit over 20,000 changed lines left out as a bulk import. Hours are not a stopwatch: a day counts each clock hour (UTC) in which at least one commit landed, so it cannot pass 24.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-volume-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/activity-volume-light.svg"/><img alt="Contributions, lines added and lines removed over the last 12 months" src="./assets/activity-volume-light.svg" width="100%"/></picture>
 
@@ -66,8 +66,8 @@ Pulled from the GitHub API on December 30, 2026. Contribution counts and streaks
 - Busiest day: June 23, 2025 with 78 contributions.
 - Biggest day for lines: August 28, 2026 with 16,972 lines changed.
 - Most hours with a push in one day: 8 on October 11, 2026.
-- Last 30 days: 42 contributions, 136 lines added and 16 removed across 9 active days.
-- Current streak: 5 days. Longest: 8 days, ending July 11, 2025.
+- Last 30 days: 46 contributions, 136 lines added and 16 removed across 10 active days.
+- Current streak: 6 days. Longest: 8 days, ending July 11, 2025.
 
 | Where the lines went | Commits | Added | Removed |
 |---|---:|---:|---:|
@@ -77,21 +77,22 @@ Pulled from the GitHub API on December 30, 2026. Contribution counts and streaks
 
 ## Open-source contributions
 
-9 merged pull requests and 1 credited commit in 10 repositories maintained by other people and teams, since 2026. Every pull request I authored that a maintainer merged outside my own account, plus co-authored upstream commits, read live from GitHub.
+10 merged pull requests and 1 credited commit in 11 repositories maintained by other people and teams, since 2026. Every pull request I authored that a maintainer merged outside my own account, plus co-authored upstream commits, read live from GitHub.
 
 <details open>
-<summary>10 repositories</summary>
+<summary>11 repositories</summary>
 
-- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) ★97994, merged [#8217](https://github.com/cheaper-inference/OmniRoute/pull/8217): ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware...
-- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) ★96545, merged [#5865](https://github.com/koala73/worldmonitor/pull/5865): Open-source real-time global intelligence dashboard, REST API, and MCP server: live geopolitics, conflicts, shipping chokepoints, markets...
-- [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) ★41341, merged [#147](https://github.com/virgiliojr94/book-to-skill/pull/147): Turn books and documents into structured, on-demand Agent Skills: ready to study, reference, and apply knowledge across AI agents.
-- [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) ★31411, merged [#2083](https://github.com/assafelovic/gpt-researcher/pull/2083): An autonomous agent that conducts deep research on any data using any LLM providers
-- [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) ★28089, merged [#1039](https://github.com/AprilNEA/OpenLogi/pull/1039): ⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀: remap buttons, DPI, and SmartShift over HID++. No account, no...
-- [agegr/pi-web](https://github.com/agegr/pi-web) ★9880, merged [#313](https://github.com/agegr/pi-web/pull/313): Web UI for the pi coding agent
-- [kukuvm/kuku-remote](https://github.com/kukuvm/kuku-remote) ★2019, merged [#98](https://github.com/kukuvm/kuku-remote/pull/98): KuKu Remote: Open code. Your nodes. Smooth control.
+- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) ★98336, merged [#8217](https://github.com/cheaper-inference/OmniRoute/pull/8217): ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware...
+- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) ★96644, merged [#5865](https://github.com/koala73/worldmonitor/pull/5865): Open-source real-time global intelligence dashboard, REST API, and MCP server: live geopolitics, conflicts, shipping chokepoints, markets...
+- [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) ★41414, merged [#147](https://github.com/virgiliojr94/book-to-skill/pull/147): Turn books and documents into structured, on-demand Agent Skills: ready to study, reference, and apply knowledge across AI agents.
+- [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) ★31426, merged [#2083](https://github.com/assafelovic/gpt-researcher/pull/2083): An autonomous agent that conducts deep research on any data using any LLM providers
+- [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) ★28182, merged [#1039](https://github.com/AprilNEA/OpenLogi/pull/1039): ⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀: remap buttons, DPI, and SmartShift over HID++. No account, no...
+- [agegr/pi-web](https://github.com/agegr/pi-web) ★9932, merged [#313](https://github.com/agegr/pi-web/pull/313): Web UI for the pi coding agent
+- [kukuvm/kuku-remote](https://github.com/kukuvm/kuku-remote) ★2060, merged [#98](https://github.com/kukuvm/kuku-remote/pull/98): KuKu Remote: Open code. Your nodes. Smooth control.
 - [DefiLlama/DefiLlama-Adapters](https://github.com/DefiLlama/DefiLlama-Adapters) ★1293, merged [#21565](https://github.com/DefiLlama/DefiLlama-Adapters/pull/21565)
-- [ANDRETRIPOL/OpenGhost](https://github.com/ANDRETRIPOL/OpenGhost) ★621, co-authored [4969f19](https://github.com/ANDRETRIPOL/OpenGhost/commit/4969f19508a4c0aa85113d3b96ca7024ce165b04): Open desktop AI agent for Windows, macOS and Linux, written from scratch: its own agent engine, its own browser tooling and its own drawing...
+- [ANDRETRIPOL/OpenGhost](https://github.com/ANDRETRIPOL/OpenGhost) ★622, co-authored [4969f19](https://github.com/ANDRETRIPOL/OpenGhost/commit/4969f19508a4c0aa85113d3b96ca7024ce165b04): Open desktop AI agent for Windows, macOS and Linux, written from scratch: its own agent engine, its own browser tooling and its own drawing...
 - [DefiLlama/dimension-adapters](https://github.com/DefiLlama/dimension-adapters) ★228, merged [#10089](https://github.com/DefiLlama/dimension-adapters/pull/10089)
+- [pham-noah/atonacht-revival](https://github.com/pham-noah/atonacht-revival) ★7, merged [#26](https://github.com/pham-noah/atonacht-revival/pull/26): Markdown notes, tasks and boards in a plain folder. Local-first, no accounts, no cloud service.
 
 </details>
 
@@ -104,7 +105,7 @@ Jump to a section below, or read the machine-readable catalog in [repos.json](./
 - [AI agents & memory](#ai-agents-memory) (14)
 - [Browser automation & scraping](#browser-automation-scraping) (6)
 - [Local inference & self-hosted](#local-inference-self-hosted) (7)
-- [Gaming & experiments](#gaming-experiments) (10)
+- [Gaming & experiments](#gaming-experiments) (11)
 
 ## Original projects
 
@@ -194,7 +195,7 @@ Local LLM runtimes, self-hosted dashboards, PaaS, and native tools.
 Game economy simulators and early web experiments.
 
 <details>
-<summary>10 repositories</summary>
+<summary>11 repositories</summary>
 
 - [t3code](https://github.com/MonteNegroX/t3code) _(fork)_: The best way to control Claude Code, Codex and more from any computer or phone
 - [Game-Anything](https://github.com/MonteNegroX/Game-Anything) _(fork)_: Game-Anything: Play Games. Learn Anything
@@ -202,6 +203,7 @@ Game economy simulators and early web experiments.
 - [cs2-inventory-simulator](https://github.com/MonteNegroX/cs2-inventory-simulator) _(fork)_: A Counter-Strike 2 Inventory Simulator
 - [kuku-remote](https://github.com/MonteNegroX/kuku-remote) _(fork)_: KuKu Remote: Open code. Your nodes. Smooth control.
 - [OpenGhost](https://github.com/MonteNegroX/OpenGhost) _(fork)_: Open desktop AI agent for Windows, macOS and Linux, written from scratch: its own agent engine, its own browser tooling and its own drawing...
+- [awesome-mac](https://github.com/MonteNegroX/awesome-mac) _(fork)_:  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy...
 - [ACE-Music-V1-Flash](https://github.com/MonteNegroX/ACE-Music-V1-Flash) _(fork)_: ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an...
 - [light-c](https://github.com/MonteNegroX/light-c) _(fork)_: A free, minimalist, lightweight, and high-performance C-drive cleanup tool.
 - [VGO](https://github.com/MonteNegroX/VGO) _(fork)_: case opening site
@@ -215,4 +217,4 @@ If something here helped you, a star takes one click. [Follow @MonteNegroX](http
 
 Coding agents and LLM tooling can read this profile directly: [AGENTS.md](./AGENTS.md), [llms.txt](./llms.txt) and [repos.json](./repos.json). Previous profile version is backed up in [README.backup.md](./README.backup.md).
 
-<p align="center"><sub>Catalog and charts regenerated from the live GitHub listing: 43 repositories (3 original), 9 merged upstream PRs, 1 star.</sub></p>
+<p align="center"><sub>Catalog and charts regenerated from the live GitHub listing: 44 repositories (3 original), 10 merged upstream PRs, 1 star.</sub></p>
